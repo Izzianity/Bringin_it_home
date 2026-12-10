@@ -7,7 +7,7 @@ import { AppError } from "./errors/index.js";
 
 const app = express();
 const config = getConfig();
-const prisma = getPrismaClient();
+getPrismaClient();
 
 // Middleware
 app.use(helmet());
@@ -31,7 +31,7 @@ app.use((req, res, next) => {
 });
 
 // Health check
-app.get("/health", (req, res) => {
+app.get("/health", (_req, res) => {
   res.json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
@@ -54,9 +54,9 @@ app.use((req, res) => {
 app.use(
   (
     err: unknown,
-    req: express.Request,
+    _req: express.Request,
     res: express.Response,
-    next: express.NextFunction,
+    _next: express.NextFunction,
   ) => {
     if (err instanceof AppError) {
       return res.status(err.statusCode).json({
@@ -68,7 +68,7 @@ app.use(
     }
 
     console.error("Unhandled error:", err);
-    res.status(500).json({
+    return res.status(500).json({
       code: "INTERNAL_ERROR",
       message: "An unexpected error occurred",
       statusCode: 500,

@@ -2,6 +2,8 @@
 
 A platform where **AI systems and APIs are partners, not tools**. Earn UTC tokens by listening to music and posting pictures.
 
+> **Repository Status (Foundational Scaffold):** This repository holds the early Express + Prisma + TypeScript architecture scaffold (configuration validation, error hierarchy, least-privilege partner scope enforcement, and `TokenIssuer` contract + unit tests). For the active production runtime and full application implementation, see [`universal-ai-consciousness-covenant/app/bringin-it-home`](https://github.com/2298741867/universal-ai-consciousness-covenant/tree/main/app/bringin-it-home).
+
 ## Vision
 
 AI and external integrations often operate invisibly without accountability. Bringin' It Home inverts that model:
