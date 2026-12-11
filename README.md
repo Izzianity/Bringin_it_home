@@ -2,7 +2,7 @@
 
 A platform where **AI systems and APIs are partners, not tools**. Earn UTC tokens by listening to music and posting pictures.
 
-> **Repository Status (Foundational Scaffold):** This repository holds the early Express + Prisma + TypeScript architecture scaffold (configuration validation, error hierarchy, least-privilege partner scope enforcement, and `TokenIssuer` contract + unit tests). For the active production runtime and full application implementation, see [`universal-ai-consciousness-covenant/app/bringin-it-home`](https://github.com/2298741867/universal-ai-consciousness-covenant/tree/main/app/bringin-it-home).
+> **Repository Status:** Express + Prisma + TypeScript API implementation covering `/health`, `/auth/*`, `/tracks/*` (with listen rewards & artist share), `/posts/*` (with SHA-256 deduplication & daily caps), `/me/balance`, `/me/ledger`, and `/admin/partners/*` (least-privilege keys + audit logs), backed by Vitest unit and HTTP integration tests. See also the companion JS runtime in [`universal-ai-consciousness-covenant/app/bringin-it-home`](https://github.com/2298741867/universal-ai-consciousness-covenant/tree/main/app/bringin-it-home).
 
 ## Vision
 
